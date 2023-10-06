@@ -1,1 +1,1 @@
-Welcome to the layout-in-css wiki!
+Welkom bij de wiki van de Grid css layout
